@@ -1,0 +1,17 @@
+{
+  "name": "KeyPass",
+  "short_name": "KeyPass",
+  "description": "A password manager built by Kelly",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4c2c2",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}
